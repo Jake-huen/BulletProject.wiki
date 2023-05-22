@@ -75,6 +75,9 @@
 ```/article?id={id}```
 #### GET
 - 특정 게시글 조회 기능
+#### Request Param
+```id: "번호(number)"```
+
 #### Response body
 ###### Status Code: 200 Ok (정상 요청)
 
@@ -164,6 +167,11 @@
 ```/article/search-title?page={page}&keyword={keyword}```
 #### GET
 - 게시글 제목 키워드 검색
+#### Request Param
+```
+   page: "페이지번호(number)",
+   keyword: "검색키워드(String)"
+```
 #### Response body
 ###### Status Code: 200 Ok (정상 요청)
 ```json
@@ -189,6 +197,8 @@
 ```/article?id={id}```
 #### DELETE
 - 특정 게시글 삭제 기능
+#### Request Param
+```id: "번호(number)"```
 #### Response body
 ###### Status Code: 200 Ok (정상 요청)
 ###### Status Code: 400 Bad Request (올바르지 않은 요청)
